@@ -9641,6 +9641,16 @@ function A() {
       "The Monkees - Last Train to Clarksville",
       "Unknown Artist - Do Wah Diddy",
       "The Lovin' Spoonful - Do You Believe in Magic?",
+      "Kelly Clarkson - Breakaway",
+      "Michael Jackson - P.Y.T. (Pretty Young Thing)",
+      "Backstreet Boys - Show Me the Meaning of Being Lonely",
+      "Matchbox Twenty - Unwell",
+      "Maroon 5 - She Will Be Loved",
+      "Bryan Adams - Heaven",
+      "Ed Sheeran and Justin Bieber - I Don't Care",
+      "Genesis - Watcher of the Skies",
+      "Sarah McLachlan - I Will Remember You",
+      "George Benson - Nothing's Gonna Change My Love for You",
     ]),
 
   On = {
@@ -11945,6 +11955,46 @@ function A() {
           {
             url: "https://soundcloud.com/the-lovin-spoonful/do-you-believe-in-magic",
             answer: "The Lovin' Spoonful - Do You Believe in Magic?",
+          },
+          {
+            url: "https://soundcloud.com/kellyclarksonofficial/kelly-clarkson-breakaway",
+            answer: "Kelly Clarkson - Breakaway",
+          },
+          {
+            url: "https://soundcloud.com/mjimmortal/p-y-t-pretty-young-thing",
+            answer: "Michael Jackson - P.Y.T. (Pretty Young Thing)",
+          },
+          {
+            url: "https://soundcloud.com/thebackstreetboys/show-me-the-meaning-of-being",
+            answer: "Backstreet Boys - Show Me the Meaning of Being Lonely",
+          },
+          {
+            url: "https://soundcloud.com/matchbox-twenty/unwell-remastered-version",
+            answer: "Matchbox Twenty - Unwell",
+          },
+          {
+            url: "https://soundcloud.com/maroon-5/she-will-be-loved-1",
+            answer: "Maroon 5 - She Will Be Loved",
+          },
+          {
+            url: "https://soundcloud.com/bryanadams/heaven",
+            answer: "Bryan Adams - Heaven",
+          },
+          {
+            url: "https://soundcloud.com/edsheeran/i-dont-care",
+            answer: "Ed Sheeran and Justin Bieber - I Don't Care",
+          },
+          {
+            url: "https://soundcloud.com/genesis4/watcher-of-the-skies-new",
+            answer: "Genesis - Watcher of the Skies",
+          },
+          {
+            url: "https://soundcloud.com/sarah-mclachlan/i-will-remember-you",
+            answer: "Sarah McLachlan - I Will Remember You",
+          },
+          {
+            url: "https://soundcloud.com/georgebensonofficial/nothings-gonna-change-my-love",
+            answer: "George Benson - Nothing's Gonna Change My Love for You",
           },
   ],
         Pn
