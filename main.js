@@ -9651,6 +9651,16 @@ function A() {
       "Genesis - Watcher of the Skies",
       "Sarah McLachlan - I Will Remember You",
       "George Benson - Nothing's Gonna Change My Love for You",
+      "John Lennon - Give Peace a Chance",
+      "John Mellencamp - Lonely Ol' Night",
+      "Styx - Fooling Yourself (The Angry Young Man)",
+      "Boston - Don't Look Back",
+      "The Cars - You're All I've Got Tonight",
+      "TV Themes - House M.D. Theme Song",
+      "Yes - Long Distance Runaround",
+      "U2 - Bullet the Blue Sky",
+      "Gotye - Somebody That I Used to Know",
+      "Simon & Garfunkel - Cloudy",
     ]),
 
   On = {
@@ -11995,6 +12005,46 @@ function A() {
           {
             url: "https://soundcloud.com/georgebensonofficial/nothings-gonna-change-my-love",
             answer: "George Benson - Nothing's Gonna Change My Love for You",
+          },
+          {
+            url: "https://soundcloud.com/john-lennon-official/give-peace-a-chance-ultimate",
+            answer: "John Lennon - Give Peace a Chance",
+          },
+          {
+            url: "https://soundcloud.com/john-mellencamp/lonely-ol-night",
+            answer: "John Mellencamp - Lonely Ol' Night",
+          },
+          {
+            url: "https://soundcloud.com/styx-official/fooling-yourself-the-angry-3",
+            answer: "Styx - Fooling Yourself (The Angry Young Man)",
+          },
+          {
+            url: "https://soundcloud.com/boston-official/dont-look-back",
+            answer: "Boston - Don't Look Back",
+          },
+          {
+            url: "https://soundcloud.com/thecarsofficial/youre-all-ive-got-tonight-1",
+            answer: "The Cars - You're All I've Got Tonight",
+          },
+          {
+            url: "https://soundcloud.com/retroniq/dr-house-md-theme-song-intro-long-version-edit-by-retroniq",
+            answer: "TV Themes - House M.D. Theme Song",
+          },
+          {
+            url: "https://soundcloud.com/yesofficial/long-distance-runaround-2003",
+            answer: "Yes - Long Distance Runaround",
+          },
+          {
+            url: "https://soundcloud.com/u2/bullet-the-blue-sky",
+            answer: "U2 - Bullet the Blue Sky",
+          },
+          {
+            url: "https://soundcloud.com/gotye/3-somebody-that-i-used-to-know",
+            answer: "Gotye - Somebody That I Used to Know",
+          },
+          {
+            url: "https://soundcloud.com/simon-garfunkel-official/cloudy",
+            answer: "Simon & Garfunkel - Cloudy",
           },
   ],
         Pn
