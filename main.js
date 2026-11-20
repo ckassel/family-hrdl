@@ -9661,6 +9661,17 @@ function A() {
       "U2 - Bullet the Blue Sky",
       "Gotye - Somebody That I Used to Know",
       "Simon & Garfunkel - Cloudy",
+      "Tom Cochrane - Life Is a Highway",
+      "The Beach Boys - Little Deuce Coupe",
+      "Aretha Franklin - Freeway of Love",
+      "The Grateful Dead - Truckin'",
+      "Ray Charles - Hit the Road Jack",
+      "The Doobie Brothers - Rockin' Down the Highway",
+      "Chuck Berry - Maybelline",
+      "Jerry Lee Lewis - Great Balls of Fire",
+      "Crosby, Stills, Nash, and Young - Carry On",
+      "Traffic - Feelin' Alright?",
+      "Jackson Browne - Doctor My Eyes",
     ]),
 
   On = {
@@ -12045,6 +12056,50 @@ function A() {
           {
             url: "https://soundcloud.com/simon-garfunkel-official/cloudy",
             answer: "Simon & Garfunkel - Cloudy",
+          },
+          {
+            url: "https://soundcloud.com/tom-cochrane/life-is-a-highway-remastered",
+            answer: "Tom Cochrane - Life Is a Highway",
+          },
+          {
+            url: "https://soundcloud.com/thebeachboys/little-deuce-coupe-114836738",
+            answer: "The Beach Boys - Little Deuce Coupe",
+          },
+          {
+            url: "https://soundcloud.com/arethafranklin/freeway-of-love-844666020",
+            answer: "Aretha Franklin - Freeway of Love",
+          },
+          {
+            url: "https://soundcloud.com/gratefuldead/grateful-dead-truckin",
+            answer: "The Grateful Dead - Truckin'",
+          },
+          {
+            url: "https://soundcloud.com/raycharles/hit-the-road-jack-54",
+            answer: "Ray Charles - Hit the Road Jack",
+          },
+          {
+            url: "https://soundcloud.com/thedoobiebrothers/rockin-down-the-highway",
+            answer: "The Doobie Brothers - Rockin' Down the Highway",
+          },
+          {
+            url: "https://soundcloud.com/chuck-berry-official/maybelline-9",
+            answer: "Chuck Berry - Maybelline",
+          },
+          {
+            url: "https://soundcloud.com/jerry-lee-lewis-official/great-balls-of-fire-46",
+            answer: "Jerry Lee Lewis - Great Balls of Fire",
+          },
+          {
+            url: "https://soundcloud.com/crosbystillsandnash/carry-on-2",
+            answer: "Crosby, Stills, Nash, and Young - Carry On",
+          },
+          {
+            url: "https://soundcloud.com/traffic-official/feelin-alright",
+            answer: "Traffic - Feelin' Alright?",
+          },
+          {
+            url: "https://soundcloud.com/jacksonbrowne/jackson-browne-doctor-my-eyes",
+            answer: "Jackson Browne - Doctor My Eyes",
           },
   ],
         Pn
