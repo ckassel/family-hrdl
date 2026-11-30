@@ -9672,6 +9672,18 @@ function A() {
       "Crosby, Stills, Nash, and Young - Carry On",
       "Traffic - Feelin' Alright?",
       "Jackson Browne - Doctor My Eyes",
+      "The Rolling Stones - Start Me Up",
+      "Led Zeppelin - Kashmir",
+      "Patsy Cline - Crazy",
+      "Adele - Rolling in the Deep",
+      "Fleetwood Mac - Songbird",
+      "Tori Amos - Silent All These Years",
+      "Joan Baez - Diamonds and Rust",
+      "Laura Nyro - Stoned Soul Picnic",
+      "Joan Armatrading - The Weakness in Me",
+      "Joni Mitchell - Carey",
+      "Lucinda Williams - Passionate Kisses",
+      "Edith Piaf - La Vie en rose",
     ]),
 
   On = {
@@ -12100,6 +12112,54 @@ function A() {
           {
             url: "https://soundcloud.com/jacksonbrowne/jackson-browne-doctor-my-eyes",
             answer: "Jackson Browne - Doctor My Eyes",
+          },
+          {
+            url: "https://soundcloud.com/rolling-stones-official/start-me-up-2009-re-mastered",
+            answer: "The Rolling Stones - Start Me Up",
+          },
+          {
+            url: "https://soundcloud.com/ledzeppelin/kashmir-2",
+            answer: "Led Zeppelin - Kashmir",
+          },
+          {
+            url: "https://soundcloud.com/patsy-cline-official/crazy-684258788",
+            answer: "Patsy Cline - Crazy",
+          },
+          {
+            url: "https://soundcloud.com/adelemusic/rolling-in-the-deep",
+            answer: "Adele - Rolling in the Deep",
+          },
+          {
+            url: "https://soundcloud.com/fleetwoodmacofficial/songbird-remastered-1",
+            answer: "Fleetwood Mac - Songbird",
+          },
+          {
+            url: "https://soundcloud.com/tori-amos-official/silent-all-these-years-2015",
+            answer: "Tori Amos - Silent All These Years",
+          },
+          {
+            url: "https://soundcloud.com/joan-baez/diamonds-and-rust-1",
+            answer: "Joan Baez - Diamonds and Rust",
+          },
+          {
+            url: "https://soundcloud.com/lauranyro/stoned-soul-picnic-album",
+            answer: "Laura Nyro - Stoned Soul Picnic",
+          },
+          {
+            url: "https://soundcloud.com/joan-armatrading-official/the-weakness-in-me-1",
+            answer: "Joan Armatrading - The Weakness in Me",
+          },
+          {
+            url: "https://soundcloud.com/jonimitchell/carey-1",
+            answer: "Joni Mitchell - Carey",
+          },
+          {
+            url: "https://soundcloud.com/lucindawilliamsofficial/passionate-kisses",
+            answer: "Lucinda Williams - Passionate Kisses",
+          },
+          {
+            url: "https://soundcloud.com/edith-piaf-official/la-vie-en-rose-1",
+            answer: "Edith Piaf - La Vie en rose",
           },
   ],
         Pn
