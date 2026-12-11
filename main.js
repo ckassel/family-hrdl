@@ -9684,6 +9684,12 @@ function A() {
       "Joni Mitchell - Carey",
       "Lucinda Williams - Passionate Kisses",
       "Edith Piaf - La Vie en rose",
+      "The Stone Poneys feat Linda Ronstadt - Different Drum",
+      "The Cranberries - Dreams",
+      "Patsy Cline - Walkin' After Midnight",
+      "Kate Bush - The Man with the Child in His Eyes",
+      "Nanci Griffith - Outbound Plane",
+      "Joan Armatrading - Show Some Emotion",
     ]),
 
   On = {
@@ -12160,6 +12166,30 @@ function A() {
           {
             url: "https://soundcloud.com/edith-piaf-official/la-vie-en-rose-1",
             answer: "Edith Piaf - La Vie en rose",
+          },
+          {
+            url: "https://soundcloud.com/stone-poneys/different-drum",
+            answer: "The Stone Poneys feat Linda Ronstadt - Different Drum",
+          },
+          {
+            url: "https://soundcloud.com/the-cranberries/dreams",
+            answer: "The Cranberries - Dreams",
+          },
+          {
+            url: "https://soundcloud.com/patsy-cline-official/walkin-after-midnight-37",
+            answer: "Patsy Cline - Walkin' After Midnight",
+          },
+          {
+            url: "https://soundcloud.com/kate-bush-official/the-man-with-the-child-in-4",
+            answer: "Kate Bush - The Man with the Child in His Eyes",
+          },
+          {
+            url: "https://soundcloud.com/nancigriffith/outbound-plane-album-version",
+            answer: "Nanci Griffith - Outbound Plane",
+          },
+          {
+            url: "https://soundcloud.com/joan-armatrading-official/show-some-emotion-1",
+            answer: "Joan Armatrading - Show Some Emotion",
           },
   ],
         Pn
