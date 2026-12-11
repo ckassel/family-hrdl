@@ -9690,6 +9690,9 @@ function A() {
       "Kate Bush - The Man with the Child in His Eyes",
       "Nanci Griffith - Outbound Plane",
       "Joan Armatrading - Show Some Emotion",
+      "Carole King - Where You Lead",
+      "Alanis Morissette - Uninvited",
+      "Susan Tedeschi - Angel from Montgomery",
     ]),
 
   On = {
@@ -12190,6 +12193,18 @@ function A() {
           {
             url: "https://soundcloud.com/joan-armatrading-official/show-some-emotion-1",
             answer: "Joan Armatrading - Show Some Emotion",
+          },
+          {
+            url: "https://soundcloud.com/carole-king-official/where-you-lead",
+            answer: "Carole King - Where You Lead",
+          },
+          {
+            url: "https://soundcloud.com/alanismorissette/uninvited-1",
+            answer: "Alanis Morrisette - Uninvited",
+          },
+          {
+            url: "https://soundcloud.com/susan-tedeschi/angel-from-montgomery",
+            answer: "Susan Tedeschi - Angel from Montgomery",
           },
   ],
         Pn
